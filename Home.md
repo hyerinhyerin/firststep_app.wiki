@@ -1,1 +1,1 @@
-Welcome to the firststep_app wiki!
+Welcome to the group-github22 wiki!
